@@ -1,41 +1,47 @@
-# 👋 Hey there, I’m Ilias El Qadiri
+# 👋 Hey, I’m Ilias El Qadiri
 
-🚀 Future Computer & Data Engineer | Building AI-powered and data-driven solutions  
-💡 Passionate about Machine Learning, Big Data, and Full-Stack Development  
-🌍 Currently working on cancer detection using Deep Learning & real-time data pipelines
-
----
-
-### 🛠️ Tech Toolbox  
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)  
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java)  
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)  
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-05122A?style=flat&logo=springboot)  
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)  
-![Kafka](https://img.shields.io/badge/-Kafka-05122A?style=flat&logo=apachekafka)  
-![Spark](https://img.shields.io/badge/-Spark-05122A?style=flat&logo=apachespark)
+**Computer & Data Engineer** — real-time apps, lakehouse analytics, and AI in production.  
+I build **on-demand delivery systems** and **cloud-native data platforms** with rigorous ops, security, and cost control.
 
 ---
 
-### 🔥 Featured Projects
-- 🧠 **Medical Image Analysis** – CNN-powered platform for early disease detection  
-- 👀 **Real-Time Person Detection** – RCNN + OpenCV for smart surveillance  
-- 🧾 **School Docs Platform** – Full-stack app with advanced search & Docker deployment  
-- 💳 **Fraud Detection System** – Kafka Streams & Spark for live anomaly detection  
+
+
+### 🧰 Tech Toolbox
+**Languages:** Python · TypeScript/JavaScript · SQL · (Scala/Java basics)  
+**Data/Streaming:** Apache Spark · Delta Lake · Kafka · Airflow (basics)  
+**Backend/Web:** FastAPI · Node.js/Express · Next.js  
+**Mobile:** Expo React Native (dev client, deep links, background tasks)  
+**Datastores:** PostgreSQL · Object Storage (OCI/GCS)  
+**Cloud & Ops:** Google Cloud (GCE, IAP, Cloud Storage) · Azure (Spark/Livy) · Oracle Cloud (Object Storage) · Docker · Nginx · GitHub Actions · Terraform (basics)  
+**Security/Observability:** JWT rotation & reuse-detection · rate limiting · structured logging & metrics
 
 ---
 
-### 📊 GitHub Stats  
-![Ilias's GitHub Stats](https://github-readme-stats.vercel.app/api?username=IliasElQ&show_icons=true&theme=radical)  
+### 🔥 Highlights
+- Designed and operated a **real-time delivery app** with stable low-latency chat and mission updates.
+- Built a **Delta Lakehouse** with batch + near-real-time ingestion (partitioning by date/store/channel) and Gold marts (sales, margin, stockouts, returns).
+- Hardened production: least-privilege firewalls, IAP-tunneled admin access, CI/CD with controlled restarts.
+- Wrote about **Apache Livy** (REST gateway for Spark): *“Remote Spark, minus the SSH.”* on Medium.
 
 ---
 
-### 📫 Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-05122A?style=flat&logo=linkedin)](https://www.linkedin.com/in/iliaselqadiri/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)](https://github.com/IliasElQ)  
-[![ResearchGate](https://img.shields.io/badge/-ResearchGate-05122A?style=flat&logo=researchgate)](https://www.researchgate.net/profile/Ilias%20El%20Qadiri)  
+### ✍️ Writing
+- **Apache Livy — Solving Remote Spark Job Submission** (Medium)  
+  RESTful /batches & /sessions, logs and status, orchestration from APIs & schedulers.
 
 ---
 
-> 🧘 “Waste no more time arguing what a good man should be. **Be one.**” – *Marcus Aurelius*
+### 📊 GitHub Stats
+![Ilias's GitHub Stats](https://github-readme-stats.vercel.app/api?username=IliasElQ&show_icons=true&theme=radical)
 
+---
+
+### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-05122A?style=flat&logo=linkedin)](https://www.linkedin.com/in/iliaselqadiri/)
+[![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)](https://github.com/IliasElQ)
+[![Medium](https://img.shields.io/badge/-Medium-05122A?style=flat&logo=medium)](https://medium.com/@iliaselqadiri)
+
+---
+
+> “Waste no more time arguing what a good man should be. **Be one.**” – *Marcus Aurelius*
