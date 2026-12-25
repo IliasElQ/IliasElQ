@@ -1,4 +1,4 @@
-I’m Ilias El Qadiri — a Computer & Data Engineer.
+I’m Ilias El Qadiri , a Computer & Data Engineer.
 
 I build and operate production systems: real-time delivery platforms,
 cloud data pipelines, and applied AI — with a strong bias toward
